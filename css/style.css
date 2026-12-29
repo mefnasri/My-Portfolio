@@ -32,3 +32,16 @@ nav a {
 }
 nav a:hover { color: #e8f0f4;
 font-style:italic ; }
+#home {
+    margin: 20px ;
+    padding: 60px ;
+    border: 2px solid #38bdf8;
+    border-radius: 15px;
+}
+#home img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 20%;
+    border: 4px outset #dfeff5;
+}
