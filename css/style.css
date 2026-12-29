@@ -1,0 +1,17 @@
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #d5d9e6;
+    color: #564c4c;
+    line-height: 1.6;
+}
+
+section {
+    padding: 50px 8%;
+}
