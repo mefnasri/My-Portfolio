@@ -62,3 +62,11 @@ p {
     text-align: justify;
 }
 
+/* L'élément block commence sur une nouvelle ligne */
+.example-block { display: block; }
+
+/* Les éléments inline restent dans le flux du texte */
+nav ul li { display: inline; }
+
+/* L'élément none n'est pas affiché */
+.hidden { display: none; }
