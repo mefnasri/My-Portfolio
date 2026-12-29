@@ -15,3 +15,20 @@ body {
 section {
     padding: 50px 8%;
 }
+header {
+    background-color: #111827;
+    padding: 20px 8%;
+}
+nav h2 { color: #c4ec8c; }
+nav ul { list-style: none; }
+nav ul li {
+    display: inline;
+    margin-right: 22px;
+}
+nav a {
+    color: #48b0dc;
+    text-decoration: none;
+    padding:20px;
+}
+nav a:hover { color: #e8f0f4;
+font-style:italic ; }
